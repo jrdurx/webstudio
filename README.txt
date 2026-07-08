@@ -1,0 +1,1 @@
+WebStudio landing final desde Figma. Abrir index.html o subir todos los archivos al hosting.
